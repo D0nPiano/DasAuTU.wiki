@@ -1,6 +1,6 @@
 Installation:
 
-sudo apt-get install ros-indigo-gmapping
+`sudo apt-get install ros-indigo-gmapping`
 
 Starten (bei Simulation)
 
