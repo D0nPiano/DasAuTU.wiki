@@ -4,6 +4,7 @@ Mit ifconfig die IP Adressen von Auto und Laptop auslesen. Im folgenden Teil die
 
 Folgende Befehle sind beim Start eines jeden Terminalfensters (auch bei neuen Reitern) auszuführen:
 	
+source exportIP.sh -u pses -p letmein
 
 	Für Laptop:
 		export ROS_IP="10.42.0.??"
