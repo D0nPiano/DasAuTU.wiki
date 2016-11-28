@@ -3,8 +3,9 @@ Laptop in AuTU2 einloggen. PW ist: letmeinletmein
 Mit ifconfig die IP Adressen von Auto und Laptop auslesen. Im folgenden Teil die Fragezeichen  entsprechend ersetzen.
 
 Folgende Befehle sind beim Start eines jeden Terminalfensters (auch bei neuen Reitern) auszuführen:
-	Für Laptop:
+	
 
+	Für Laptop:
 		export ROS_IP="10.42.0.??"
 		export ROS_HOSTNAME="10.42.0.??"
 		export ROS_MASTER_URI="http://10.42.0.??:11311/"
