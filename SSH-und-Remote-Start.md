@@ -16,10 +16,11 @@ source exportIP.sh -u pses -p letmein
 
 Anschließend roscore auf Laptop starten mit `roscore`, anschließend die nodes ausführen
 
+	Für Laptop:
+		roslaunch autu_control network_car.launch
 
-
-
-
+	Für Auto (*.59 ggf. ersetzen):
+		roslaunch autu_control network_laptop.launch 
 
 ### Veraltete Version
 
