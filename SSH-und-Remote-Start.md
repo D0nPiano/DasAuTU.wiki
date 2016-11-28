@@ -10,9 +10,9 @@ source exportIP.sh -u pses -p letmein
 		Im Skriptordner vom exportIP-Skript folgeneden Befehl ausführen:
 		source ./exportIp.sh -u pses -p letmein
 
-	Für Auto:
+	Für Auto (*.59 ggf. ersetzen):
 		sudo su
-		source ~/exportCarIp.sh 10.42.0.59 -u root -p letmein
+		source ./exportCarIp.sh 10.42.0.59 -u root -p letmein
 
 Anschließend roscore auf Laptop starten mit `roscore`, anschließend die nodes ausführen
 
