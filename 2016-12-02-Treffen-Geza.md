@@ -1,5 +1,5 @@
 ##1. Überblick
-* Auto fährteit im Kreis, ca. 1 min für Rundkurs.
+* Auto fährt im Kreis, ca. 1 min für Rundkurs.
 * Automatisations Skripte
 * Mapping (Kinect & Gmapping)
 
@@ -20,6 +20,10 @@ Verbesserungsvorschläge?
 Bis Donnerstag kann Geza über Folien drübergucken.
 
 Publikum: Schürr, Mitarbeiter, Geza, andere Teams
+
+
+
+Anschließend: Diskussionsrunde
 
 ###Diverses
 Nicht jeder Reden, max. 2. Z.B. getrennt in Simulation / Reale Fahrt.
