@@ -11,7 +11,7 @@ source exportIP.sh -u pses -p letmein
 		source ./exportIp.sh -u pses -p letmein
 		**Abkürzung:** in .bashrc file ganz unten "source /home/pses/exportIP.sh" hinzufügen
 
-	Für Auto (*.59 ggf. ersetzen):
+	Für Auto (*.59 ggf. durch Laptop IP-Adresse ersetzen):
 		sudo su
 		source ./exportCarIp.sh 10.42.0.59 -u root -p letmein
 
