@@ -9,6 +9,7 @@ source exportIP.sh -u pses -p letmein
 	Für Laptop:
 		Im Skriptordner vom exportIP-Skript folgeneden Befehl ausführen:
 		source ./exportIp.sh -u pses -p letmein
+		**Abkürzung:** in .bashrc file ganz unten "source /home/pses/exportIP.sh" hinzufügen
 
 	Für Auto (*.59 ggf. ersetzen):
 		sudo su
