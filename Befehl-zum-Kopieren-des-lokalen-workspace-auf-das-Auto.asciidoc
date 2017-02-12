@@ -1,0 +1,1 @@
+cp -r -u -v /home/pses/catkin_ws/src/autu/* /media/autu/catkin_ws/src/autu/
